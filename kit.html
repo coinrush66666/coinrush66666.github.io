@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>幣Rush聯盟｜講義＋工具包</title>
+<meta name="description" content="四本講義、12 個免費工具。">
+<meta name="theme-color" content="#0C0704">
+<meta property="og:type" content="website">
+<meta property="og:title" content="幣Rush聯盟｜講義＋工具包">
+<meta property="og:description" content="四本講義、12 個免費工具。">
+<meta property="og:image" content="https://coinrush66666.github.io/assets/kit/og.jpg?v=12282159">
+<link rel="icon" href="assets/icon.png">
+<link rel="preload" as="font" type="font/woff" href="assets/kit/head.woff?v=12282159" crossorigin>
+<style>
+@font-face{font-family:"BR Kit";src:url("assets/kit/head.woff?v=12282159") format("woff");font-weight:700;font-display:swap}
+:root{--ink:#0C0704;--wood:#2B1709;--cream:#FFF7EC;--dim:#CDB9A1;--amber:#FFB24A;--lcd:#FFC93C;--lcdink:#3A1D04;--pad:20px;
+--head:"BR Kit","PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;--body:"PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;
+--cut:repeating-linear-gradient(90deg,rgba(255,247,236,.5) 0 9px,rgba(255,247,236,0) 9px 17px) 0 0/100% 2px no-repeat}
+*{box-sizing:border-box}
+html{background:var(--ink);-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;color:var(--cream);font:400 16px/1.65 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}
+p{text-wrap:pretty}
+ul,ol{list-style:none}
+h1,h2,h3,b,strong{font-family:var(--head);font-weight:700}
+a{color:inherit;text-decoration:none}
+img{display:block}
+a:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+[id]{scroll-margin-top:16px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--pad)}
+.bar{display:flex;align-items:center;gap:9px;height:56px;padding-top:6px}
+.bar svg{width:27px;height:25px;color:var(--amber)}
+.bar b{font-size:20px;line-height:1}
+h1{padding-top:8px;font-size:min(10.4vw,54px);line-height:1.18}
+h1 span{display:block}
+h1 .l2{color:var(--amber)}
+.lead{margin-top:12px;font-size:17px;color:var(--dim)}
+.nav{display:grid;grid-template-columns:repeat(5,auto);gap:8px;margin-top:20px;max-width:520px}
+.nav a{display:grid;place-items:center;min-height:48px;border-radius:10px;background:var(--wood);color:var(--cream)}
+.nav b{font-size:17px;line-height:1}
+.nav a:active{background:#45270F}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:6px 18px;border-radius:12px;background:var(--lcd);color:var(--lcdink);transition:background-color .15s}
+.btn b{font-size:19px;line-height:1.2}
+.btn span{font-size:15px;font-weight:600}
+.btn:active{background:#FFDE85}
+@media (hover:hover){.btn:hover{background:#FFDA74}.nav a:hover{background:#45270F}}
+
+.books{margin-top:30px}
+.book{display:grid;grid-template-columns:118px 1fr;gap:0 16px;padding:22px 0;background:var(--cut)}
+.cv{grid-row:1/3;align-self:start}
+.cv img{width:100%;height:auto}
+.lv{display:flex;align-items:center;gap:9px;font-size:16px;line-height:1.3;color:var(--dim)}
+.lv b{color:var(--amber);font-size:17px}
+.book h2{margin-top:3px;font-size:23px;line-height:1.28;text-wrap:balance}
+.who{margin-top:7px;line-height:1.5}
+.wt{margin-top:3px;font-size:15px;line-height:1.55;color:var(--dim)}
+.book .btn{margin-top:12px}
+.bn{padding:18px 0 0;background:var(--cut);font-size:15px;color:var(--dim)}
+
+.slab{margin-top:52px;padding-bottom:9px;background:#A35F10;clip-path:polygon(0 0,100% 0,100% calc(100% - 30px),0 100%)}
+.lcd{padding:18px 0 46px;color:var(--lcdink);clip-path:polygon(0 0,100% 0,100% calc(100% - 30px),0 100%);
+background:repeating-linear-gradient(0deg,rgba(58,29,4,.07) 0 1px,rgba(58,29,4,0) 1px 4px),repeating-linear-gradient(90deg,rgba(58,29,4,.07) 0 1px,rgba(58,29,4,0) 1px 4px),radial-gradient(120% 90% at 55% 45%,#FFD34A,#E9A01C)}
+.lcd .no{display:flex;align-items:flex-end;justify-content:space-between;padding-bottom:8px;border-bottom:2px solid}
+.lcd .no b{font-size:18px;line-height:1.2}
+.lcd img{image-rendering:pixelated;max-width:100%;height:auto}
+.lcd h2{margin-top:15px}
+.lcd .d{margin-top:13px;font-size:17px;font-weight:500;line-height:1.55}
+
+.grp{padding-top:46px}
+.gh{padding-bottom:16px}
+.gh h2{font-size:32px;line-height:1.2;color:var(--amber)}
+.gh p{margin-top:3px;color:var(--dim)}
+.tool{display:flex;flex-direction:column;padding:22px 0 24px;background:var(--cut)}
+.tool h3{font-size:22px;line-height:1.3}
+.one{margin-top:3px;line-height:1.45}
+.one strong{font-size:17px;color:var(--dim)}
+.how{margin-top:11px;font-size:17px;line-height:1.65}
+.how b{color:var(--amber)}
+.nt{margin-top:8px;font-size:15px;line-height:1.6;color:var(--dim)}
+.op{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:auto;padding-top:15px}
+.host{min-width:0;font-size:15px;line-height:1.35;color:var(--dim);overflow-wrap:anywhere}
+.op .btn{flex:none;width:136px}
+
+footer{margin-top:44px;padding-bottom:calc(44px + env(safe-area-inset-bottom,0px));font-size:15px;line-height:1.75;color:var(--dim)}
+footer .wrap>p:first-child{padding-top:22px;background:var(--cut)}
+footer p+p{margin-top:12px}
+footer b{color:var(--cream)}
+@media (max-width:359px){.book{grid-template-columns:92px 1fr;gap:0 13px}.nav{gap:6px}.nav b{font-size:16px}}
+@media (min-width:760px){
+:root{--pad:32px}
+.books{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.book{grid-template-columns:150px 1fr}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+}
+</style>
+</head>
+<body>
+<main>
+<header class="wrap">
+<p class="bar"><svg viewBox="0 0 100 92" aria-hidden="true"><path fill="currentColor" d="M4 70L14 40L34 50L30 84ZM17 35L30 12L50 30L37 46ZM33 10L50 3L66 8L53 28ZM34 86L38 51L52 35L54 68ZM57 30L71 11L100 33L80 30ZM55 36L78 35L93 41L59 49Z"/></svg><b>幣Rush聯盟</b></p>
+<h1><span>講義＋工具包，</span><span class="l2">都在這一頁</span></h1>
+<p class="lead">四本講義 175 頁，加 12 個免費工具。</p>
+<nav class="nav" aria-label="跳到"><a href="#ta"><b>講義</b></a><a href="#watch"><b>看盤</b></a><a href="#pick"><b>選股</b></a><a href="#chain"><b>查鏈上</b></a><a href="#more"><b>加碼</b></a></nav>
+</header>
+<section class="wrap" id="ta" aria-label="講義">
+<ol class="books">
+<li class="book"><a class="cv" href="assets/handout/rush-01.pdf?openExternalBrowser=1" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="assets/kit/b1.webp?v=12282159" width="360" height="450" alt=""></a><div class="tx"><p class="lv"><b>小白</b><span>43 頁</span></p><h2>轉帳與下單</h2><p class="who">給還沒下過單的人</p><p class="wt">按鈕在哪、單子怎麼看，先用模擬練一次。</p></div><a class="btn" href="assets/handout/rush-01.pdf?openExternalBrowser=1" target="_blank" rel="noopener" aria-label="打開小白講義：轉帳與下單"><b>打開</b><span>3.4 MB</span></a></li>
+<li class="book"><a class="cv" href="assets/handout/rush-02.pdf?openExternalBrowser=1" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="assets/kit/b2.webp?v=12282159" width="360" height="450" alt=""></a><div class="tx"><p class="lv"><b>初階</b><span>41 頁</span></p><h2>一筆交易的成本</h2><p class="who">給剛開始看 K 線的人</p><p class="wt">K 線、撐壓，到算完一筆單。</p></div><a class="btn" href="assets/handout/rush-02.pdf?openExternalBrowser=1" target="_blank" rel="noopener" aria-label="打開初階講義：一筆交易的成本"><b>打開</b><span>0.7 MB</span></a></li>
+<li class="book"><a class="cv" href="assets/handout/rush-03.pdf?openExternalBrowser=1" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="assets/kit/b3.webp?v=12282159" width="360" height="450" alt=""></a><div class="tx"><p class="lv"><b>中階</b><span>46 頁</span></p><h2>突破與假突破</h2><p class="who">給分不清突破真假的人</p><p class="wt">型態、波動，拿舊行情自己測一遍。</p></div><a class="btn" href="assets/handout/rush-03.pdf?openExternalBrowser=1" target="_blank" rel="noopener" aria-label="打開中階講義：突破與假突破"><b>打開</b><span>0.7 MB</span></a></li>
+<li class="book"><a class="cv" href="assets/handout/rush-04.pdf?openExternalBrowser=1" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="assets/kit/b4.webp?v=12282159" width="360" height="450" alt=""></a><div class="tx"><p class="lv"><b>高階</b><span>45 頁</span></p><h2>策略失靈了嗎？</h2><p class="who">給策略忽然不靈的人</p><p class="wt">三種週期一起看，50 筆練習帳本逐筆對。</p></div><a class="btn" href="assets/handout/rush-04.pdf?openExternalBrowser=1" target="_blank" rel="noopener" aria-label="打開高階講義：策略失靈了嗎？"><b>打開</b><span>0.7 MB</span></a></li>
+</ol>
+<p class="bn">圖用比特幣當例子，K 線的看法，看股票也用得到。</p>
+</section>
+<div class="slab"><div class="lcd"><div class="wrap">
+<p class="no"><b>工具包</b><img src="assets/kit/bars.png?v=12282159" width="58" height="40" alt=""></p>
+<h2><img src="assets/kit/tools.png?v=12282159" width="278" height="42" alt="12 個免費工具"></h2>
+<p class="d">12/28 全部打開看過，不用登入就能看。</p>
+</div></div></div>
+<div class="wrap">
+<section class="grp" id="watch"><div class="gh"><h2>看盤</h2><p>看大盤、看 K 線、看掛單</p></div>
+<ul class="tools"><li class="tool"><h3>股票市場熱圖</h3><p class="one"><strong>一張圖看完整個台股</strong></p><p class="how">一格是一家公司，<b>格子越大，市值越大</b>。點「金融」這種類股名字會放大，點「全部」就回來。</p><p class="nt">綠色是漲、紅色是跌，跟台灣的看盤軟體相反。跳出 Google 登入的白框，按 ✕ 關掉就好。</p><div class="op"><span class="host">tw.tradingview.com</span><a class="btn" href="https://tw.tradingview.com/heatmap/stock/#%7B%22dataSource%22%3A%22AllTW%22%2C%22blockColor%22%3A%22change%22%2C%22blockSize%22%3A%22market_cap_basic%22%2C%22grouping%22%3A%22sector%22%7D" target="_blank" rel="noopener" aria-label="打開股票市場熱圖"><b>打開</b></a></div></li>
+<li class="tool"><h3>TradingView 圖表</h3><p class="one"><strong>不登入也能看 K 線</strong></p><p class="how">點左上角的代號，<b>打 2330 就換成台積電</b>，選右邊寫 TWSE 的。點最上面的 D，可以換成週 K、月 K。</p><p class="nt">畫線、加指標要免費帳號。看大約 5 分鐘會跳出註冊框，重新整理網頁，圖就回來。</p><div class="op"><span class="host">tw.tradingview.com</span><a class="btn" href="https://tw.tradingview.com/chart/" target="_blank" rel="noopener" aria-label="打開TradingView 圖表"><b>打開</b></a></div></li>
+<li class="tool"><h3>OrderBook Heatmap</h3><p class="one"><strong>每個價錢，排了多少單</strong></p><p class="how"><b>紅色等著賣，藍色等著買，越亮排得越多</b>；圓點才是真的成交。亮的那條隨時能撤單，價格不一定會停在那裡。</p><p class="nt">看的是加密貨幣，共 6 種，沒有比特幣。介面是英文，手機橫著看比較清楚。</p><div class="op"><span class="host">elenchev.github.io</span><a class="btn" href="https://elenchev.github.io/order-book-heatmap/" target="_blank" rel="noopener" aria-label="打開OrderBook Heatmap"><b>打開</b></a></div></li></ul></section>
+<section class="grp" id="pick"><div class="gh"><h2>選股</h2><p>篩條件、看產業、查本益比和除息</p></div>
+<ul class="tools"><li class="tool"><h3>Stock Screener</h3><p class="one"><strong>28 種選股法，收盤後自動跑</strong></p><p class="how">等數字跑完，點那排的 <b>Minervini</b>，就剩下均線往上排好、比七成台股強的。點 All Stocks 回到全部。</p><p class="nt">篩出來只是符合條件，不是推薦。最上面綠框的日期是資料日，不一定是今天。介面是英文。</p><div class="op"><span class="host">xang1234.github.io</span><a class="btn" href="https://xang1234.github.io/stock-screener/#/scan?market=TW" target="_blank" rel="noopener" aria-label="打開Stock Screener"><b>打開</b></a></div></li>
+<li class="tool"><h3>產業價值鏈資訊平台</h3><p class="one"><strong>上中下游，誰在哪一段</strong></p><p class="how">先打開的是半導體的上游，往左滑是中游、下游。<b>點一格，圖的下面就列出那一段的公司</b>。</p><p class="nt">圖的最上面往左滑到底，有選單可以換產業。這是櫃買中心的官方網站，照電腦排版，手機打橫比較好看。</p><div class="op"><span class="host">ic.tpex.org.tw</span><a class="btn" href="https://ic.tpex.org.tw/introduce.php?ic=D000" target="_blank" rel="noopener" aria-label="打開產業價值鏈資訊平台"><b>打開</b></a></div></li>
+<li class="tool"><h3>證交所本益比、殖利率表</h3><p class="one"><strong>每天算好，不用自己算</strong></p><p class="how">打開就是最新一個交易日，往左滑看後面幾欄。<b>本益比要跟同產業比</b>：「分類」選產業，再按「查詢」。</p><p class="nt">寫「-」是公司近 4 季沒有盈餘，不計算。這張只有上市的，上櫃的要到櫃買中心查。</p><div class="op"><span class="host">twse.com.tw</span><a class="btn" href="https://www.twse.com.tw/zh/trading/historical/bwibbu-day.html" target="_blank" rel="noopener" aria-label="打開證交所本益比、殖利率表"><b>打開</b></a></div></li>
+<li class="tool"><h3>證交所除權除息預告表</h3><p class="one"><strong>哪天除息、配多少</strong></p><p class="how">「每頁」改成「全部」，再點「除權除息日期」，<b>最近的就排到最上面</b>。往左滑到「現金股利」，就是每股配幾元。</p><p class="nt">除息日當天才買，這次領不到。年份是民國年，115 年就是 2026 年。這張也只有上市的。</p><div class="op"><span class="host">twse.com.tw</span><a class="btn" href="https://www.twse.com.tw/zh/announcement/ex-right/twt48u.html" target="_blank" rel="noopener" aria-label="打開證交所除權除息預告表"><b>打開</b></a></div></li></ul></section>
+<section class="grp" id="chain"><div class="gh"><h2>查鏈上</h2><p>比特幣礦工費、地址、錢包授權</p></div>
+<ul class="tools"><li class="tool"><h3>mempool.space</h3><p class="one"><strong>現在轉比特幣，要付多少礦工費</strong></p><p class="how">看中間三格：低、中、高，下面的美元就是<b>轉一筆大約要付多少</b>。急就照高的付，不急就照低的。</p><p class="nt">手機打開是簡體字。看到「加速」不用按，那是網站另外收費的服務。</p><div class="op"><span class="host">mempool.space</span><a class="btn" href="https://mempool.space/" target="_blank" rel="noopener" aria-label="打開mempool.space"><b>打開</b></a></div></li>
+<li class="tool"><h3>mempool.space 查地址</h3><p class="one"><strong>誰的比特幣地址都能查</strong></p><p class="how">先打開的是比特幣第一個區塊的地址。「已确认余额」跟「总接收量」一樣，就是<b>收到的一顆都沒轉走</b>。</p><p class="nt">想查別的，把地址貼到最上面的框，再按放大鏡。只能查比特幣，0x 開頭的查不到。</p><div class="op"><span class="host">mempool.space</span><a class="btn" href="https://mempool.space/address/1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa" target="_blank" rel="noopener" aria-label="打開mempool.space 查地址"><b>打開</b></a></div></li>
+<li class="tool"><h3>revoke.cash</h3><p class="one"><strong>你的錢包，授權給了誰</strong></p><p class="how">貼上 0x 開頭的地址就列出來，<b>不用連錢包</b>。一次看一條鏈，換了鏈要再看一次。風險寫「高」的先收回。</p><p class="nt">要收回才需要連錢包，每收一筆要付一次礦工費。不管哪個網站要你打助記詞或私鑰，都不要打。手機打開是簡體字。</p><div class="op"><span class="host">revoke.cash</span><a class="btn" href="https://revoke.cash/" target="_blank" rel="noopener" aria-label="打開revoke.cash"><b>打開</b></a></div></li></ul></section>
+<section class="grp" id="more"><div class="gh"><h2>加碼</h2><p>玩一次區塊鏈、讀巴菲特的信</p></div>
+<ul class="tools"><li class="tool"><h3>Blockchain Demo</h3><p class="one"><strong>改一個字，整排變紅</strong></p><p class="how">在第 1 塊的 Data 打一個字，<b>5 塊全部變紅</b>。從第 1 塊開始按 Mine，才會一塊一塊變回綠色。</p><p class="nt">這是示範網頁，沒有連到真的鏈，也不碰真的幣。介面是英文。</p><div class="op"><span class="host">andersbrownworth.com</span><a class="btn" href="https://andersbrownworth.com/blockchain/blockchain" target="_blank" rel="noopener" aria-label="打開Blockchain Demo"><b>打開</b></a></div></li>
+<li class="tool"><h3>巴菲特股東信</h3><p class="one"><strong>1977 到 2024，一年一封</strong></p><p class="how">波克夏官網的英文原文，點年份就能讀。<b>「別人貪婪時恐懼」那句，在 1986 年那封</b>。</p><p class="nt">年份的字很小，先用兩根手指放大再點。2002 年以後的是 PDF。</p><div class="op"><span class="host">berkshirehathaway.com</span><a class="btn" href="https://www.berkshirehathaway.com/letters/letters.html" target="_blank" rel="noopener" aria-label="打開巴菲特股東信"><b>打開</b></a></div></li></ul></section>
+</div>
+</main>
+<footer><div class="wrap">
+<p>打不開？長按「打開」複製網址，貼到手機的 Safari 或 Chrome。工具網站不是我們做的，也沒有合作，畫面和數字以對方網站為準。</p>
+<p><b>投資警語：</b>不是投資建議｜過去績效不代表未來成效｜僅供參考｜本作品僅分享工具內容</p>
+<p>© 幣Rush聯盟</p>
+</div></footer>
+</body>
+</html>
